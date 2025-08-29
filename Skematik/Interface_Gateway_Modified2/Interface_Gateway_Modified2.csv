@@ -1,0 +1,23 @@
+Id;Designator;Footprint;Quantity;Designation;Supplier and ref
+1;U1;DIP-14_W7.62mm_Socket;1;HC125;
+2;D3;D_A-405_P10.16mm_Horizontal;1;Z5.6;
+3;R13;R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal;1;330R;
+4;C8;CP_Radial_D5.0mm_P2.50mm;1;10uF 25V;
+5;U3;DIP-14_W7.62mm_Socket;1;HC20;
+6;C1,C2,C5,C3,C46;C_Rect_L7.0mm_W2.5mm_P5.00mm;5;150nF 63V;
+7;U6;SSOP-28_5.3x10.2mm_P0.65mm;1;FT232RL;
+8;R7,R12;R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal;2;10K;
+9;J1,J2,J3,J4;IDC-Header_2x05_P2.54mm_Horizontal;4;HDR_10;
+10;R2,R1,R9,R8,R10,R11;R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal;6;150R;
+11;J6;USB_A_Molex_67643_Horizontal;1;USB_A;
+12;D2,D1;LED_D3.0mm;2;LED;
+13;C6,C4;C_Disc_D3.8mm_W2.6mm_P2.50mm;2;47pF;
+14;C47;CP_Radial_D6.3mm_P2.50mm;1;330uF 16V;
+15;TP5,TP2,TP4,TP6,TP3,TP1;TestPoint_Plated_Hole_D3.0mm;6;TestPoint;
+16;R5,R6,R3,R4;R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal;4;240R;
+17;J5;BarrelJack_GCT_DCJ200-10-A_Horizontal;1;Barrel_Jack_MountingPin;
+18;F2;Fuseholder_Cylinder-5x20mm_Stelvio-Kontek_PTF78_Horizontal_Open;1;Fuse 5V;
+19;U5;TO-220-3_Vertical;1;L7805;
+20;U2;DIP-14_W7.62mm_Socket;1;MM74HCT14;
+21;F1;Fuseholder_Cylinder-5x20mm_Stelvio-Kontek_PTF78_Horizontal_Open;1;Fuse 12V;
+22;C9;CP_Radial_D5.0mm_P2.50mm;1;1uF 10V;
